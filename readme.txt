@@ -2,9 +2,9 @@
 Contributors: ivanusto
 Tags: share buttons, social sharing, related posts, privacy, ad blocker
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,9 @@ No. Share previews come from your SEO plugin's Open Graph tags. Check that one i
 No. The redirect URL carries a query string and is sent with no-cache headers, which page caches skip by default.
 
 == Changelog ==
+
+= 0.1.1 =
+* Tested up to WordPress 7.2: buttons, the same-site redirect, related posts and the REST settings behave as in 7.1. The button markup is unchanged, so the ad blocker rule check from 0.1.0 still applies.
 
 = 0.1.0 =
 * First release.
